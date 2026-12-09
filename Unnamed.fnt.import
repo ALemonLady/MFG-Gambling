@@ -1,0 +1,17 @@
+[remap]
+
+importer="font_data_bmfont"
+type="FontFile"
+uid="uid://boradci55pijf"
+path="res://.godot/imported/Unnamed.fnt-2afa174ca2301e706dec9062634323f7.fontdata"
+
+[deps]
+
+source_file="res://Unnamed.fnt"
+dest_files=["res://.godot/imported/Unnamed.fnt-2afa174ca2301e706dec9062634323f7.fontdata"]
+
+[params]
+
+fallbacks=[]
+compress=true
+scaling_mode=2

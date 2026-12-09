@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://85j3ro207xpo"
+path="res://.godot/imported/domer beat real_2.mp3-820a0a8aea8312a268b7ff30802e17a8.mp3str"
+
+[deps]
+
+source_file="res://domer beat real_2.mp3"
+dest_files=["res://.godot/imported/domer beat real_2.mp3-820a0a8aea8312a268b7ff30802e17a8.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

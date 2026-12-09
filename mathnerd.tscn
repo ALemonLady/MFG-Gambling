@@ -1,0 +1,686 @@
+[gd_scene format=3 uid="uid://baj0024i47n50"]
+
+[ext_resource type="Script" uid="uid://sjcjpa5yybw2" path="res://guy.gd" id="1_4cwxi"]
+[ext_resource type="Shader" uid="uid://crboxx3rpebdc" path="res://damage.gdshader" id="2_gx28h"]
+[ext_resource type="Texture2D" uid="uid://2dkynkr7wna7" path="res://first grader.png" id="3_w7x50"]
+[ext_resource type="FontFile" uid="uid://ceja425qp7cng" path="res://Font_soulsV2_Title-Regular.ttf" id="4_njqm8"]
+[ext_resource type="Texture2D" uid="uid://kcv14h3ujlrm" path="res://deadguy.png" id="5_1nwvf"]
+[ext_resource type="FontFile" uid="uid://boradci55pijf" path="res://Unnamed.fnt" id="6_w7x50"]
+[ext_resource type="Script" uid="uid://4u2gohsi1mpv" path="res://addons/filtered_edits/filtered_line_edit/filtered_line_edit.gd" id="7_n8ijn"]
+[ext_resource type="Texture2D" uid="uid://dud367hnhtik1" path="res://textbox.png" id="7_njqm8"]
+
+[sub_resource type="Gradient" id="Gradient_prwsp"]
+interpolation_mode = 1
+colors = PackedColorArray(0, 0, 0, 0.23921569, 0, 0, 0, 0)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_62y41"]
+gradient = SubResource("Gradient_prwsp")
+fill = 1
+fill_from = Vector2(0.50869566, 0.50652176)
+fill_to = Vector2(0.8565217, 0.23260869)
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_alf57"]
+resource_local_to_scene = true
+shader = ExtResource("2_gx28h")
+shader_parameter/flash_color = Color(0.68235296, 0.13725491, 0.20392157, 1)
+shader_parameter/flash_value = 0.0
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_n8ijn"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_bmrsq"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_hlk4p"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_g581p"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_nkrs4"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_ftorq"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_njqm8"]
+bg_color = Color(0.18039216, 0.13333334, 0.18431373, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_1nwvf"]
+bg_color = Color(0.9764706, 0.7607843, 0.16862746, 1)
+
+[sub_resource type="Animation" id="Animation_njqm8"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("TextEdit:scale")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(3, 3)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("RichTextLabel:scale")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(2, 2)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("RichTextLabel:rotation")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [0.0]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("RichTextLabel:position")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(400.00006, -83)]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("RichTextLabel:modulate")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 0)]
+}
+
+[sub_resource type="Animation" id="Animation_1nwvf"]
+resource_name = "maths"
+length = 0.2
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("TextEdit:scale")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.1, 0.2, 1),
+"transitions": PackedFloat32Array(3.0314329, 0.2871747, 1, 1),
+"update": 0,
+"values": [Vector2(2, 6), Vector2(4, 2), Vector2(3, 3), Vector2(3, 3)]
+}
+
+[sub_resource type="Animation" id="Animation_n8ijn"]
+resource_name = "nomaths"
+length = 1.5
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("TextEdit:scale")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.2, 0.4),
+"transitions": PackedFloat32Array(1, 5.2780347, 3.0314329),
+"update": 0,
+"values": [Vector2(3, 3), Vector2(4, 4), Vector2(0, 0)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("RichTextLabel:scale")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0.26666668, 0.53333336, 1.5),
+"transitions": PackedFloat32Array(5.2780285, 0.32987696, 1),
+"update": 0,
+"values": [Vector2(0, 0), Vector2(2.5, 2.5), Vector2(2, 2)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("RichTextLabel:rotation")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0.4, 1.5),
+"transitions": PackedFloat32Array(0.24999996, 1),
+"update": 0,
+"values": [0.0, 0.0]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("RichTextLabel:position")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0.6666667, 1.5),
+"transitions": PackedFloat32Array(3.4822018, 1),
+"update": 0,
+"values": [Vector2(400.00006, -83), Vector2(400, -40)]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("RichTextLabel:modulate")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(0.4, 0.6666667, 1.5),
+"transitions": PackedFloat32Array(1, 4.2870936, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 1), Color(1, 1, 1, 1), Color(1, 1, 1, 0)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_n8ijn"]
+_data = {
+&"RESET": SubResource("Animation_njqm8"),
+&"maths": SubResource("Animation_1nwvf"),
+&"nomaths": SubResource("Animation_n8ijn")
+}
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_62y41"]
+height = 48.0
+
+[sub_resource type="Animation" id="Animation_nfvhy"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Marker2D/Guy:scale")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(1, 1)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Marker2D/Guy:position")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(0, 0)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("Marker2D/Guy:rotation")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [0.0]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("Shadow:offset")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(0, 0)]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("Shadow:scale")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(0.5, 0.5)]
+}
+tracks/5/type = "value"
+tracks/5/imported = false
+tracks/5/enabled = true
+tracks/5/path = NodePath("Marker2D/Guy/RichTextLabel:position")
+tracks/5/interp = 1
+tracks/5/loop_wrap = true
+tracks/5/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(-304, -81)]
+}
+tracks/6/type = "value"
+tracks/6/imported = false
+tracks/6/enabled = true
+tracks/6/path = NodePath("Marker2D/Guy:material:shader_parameter/flash_value")
+tracks/6/interp = 1
+tracks/6/loop_wrap = true
+tracks/6/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [0.0]
+}
+tracks/7/type = "value"
+tracks/7/imported = false
+tracks/7/enabled = true
+tracks/7/path = NodePath(".:knockback_mult")
+tracks/7/interp = 1
+tracks/7/loop_wrap = true
+tracks/7/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [1.0]
+}
+
+[sub_resource type="Animation" id="Animation_lldsj"]
+resource_name = "hurt"
+length = 0.5
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Marker2D/Guy:material:shader_parameter/flash_value")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.5),
+"transitions": PackedFloat32Array(1.8660665, 1),
+"update": 0,
+"values": [1.0, 0.0]
+}
+
+[sub_resource type="Animation" id="Animation_domqy"]
+resource_name = "idle"
+length = 10.0
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Marker2D/Guy:scale")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.10000001, 1),
+"transitions": PackedFloat32Array(0.108818784, 0.1649385, 1),
+"update": 0,
+"values": [Vector2(1, 1), Vector2(1.25, 0.75), Vector2(1, 1)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Marker2D/Guy:position")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(),
+"transitions": PackedFloat32Array(),
+"update": 0,
+"values": []
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("Marker2D/Guy:rotation")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(0.26794338),
+"update": 0,
+"values": [0.0]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("Shadow:offset")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(0.28717452),
+"update": 0,
+"values": [Vector2(0, 0)]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("Shadow:scale")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(0.26794332),
+"update": 0,
+"values": [Vector2(0.5, 0.25)]
+}
+tracks/5/type = "value"
+tracks/5/imported = false
+tracks/5/enabled = true
+tracks/5/path = NodePath("Marker2D/Guy/RichTextLabel:position")
+tracks/5/interp = 1
+tracks/5/loop_wrap = true
+tracks/5/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(-305, -91)]
+}
+
+[sub_resource type="Animation" id="Animation_alf57"]
+resource_name = "kbmult"
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:knockback_mult")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 1),
+"transitions": PackedFloat32Array(0.21763767, 1),
+"update": 0,
+"values": [1.0, 0.0]
+}
+
+[sub_resource type="Animation" id="Animation_3ph5a"]
+resource_name = "walk"
+length = 0.8
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Marker2D/Guy:scale")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.2, 0.39999998, 0.6, 0.8),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1),
+"update": 0,
+"values": [Vector2(1, 1), Vector2(1, 1), Vector2(1, 1), Vector2(1, 1), Vector2(1, 1)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Marker2D/Guy:position")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.19999999, 0.39999998, 0.6, 0.8),
+"transitions": PackedFloat32Array(0.26794338, 4.287095, 0.26794338, 3.7321315, 4.287095),
+"update": 0,
+"values": [Vector2(0, 0), Vector2(0, -15), Vector2(0, 0), Vector2(0, -15), Vector2(0, 0)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("Marker2D/Guy:rotation")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0, 0.19999999, 0.39999998, 0.6, 0.8),
+"transitions": PackedFloat32Array(0.26794338, 1.6245049, 0.26794338, 2.143547, 1.6245049),
+"update": 0,
+"values": [0.0, 0.2617993877991494, 0.0, -0.2617993877991494, 0.0]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("Shadow:offset")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0, 0.2, 0.4, 0.6, 0.8),
+"transitions": PackedFloat32Array(0.28717452, 2.143547, 0.37892905, 2.6390157, 1),
+"update": 0,
+"values": [Vector2(0, 0), Vector2(5, 0), Vector2(0, 0), Vector2(-5, 0), Vector2(0, 0)]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("Shadow:scale")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(0, 0.19914556, 0.4, 0.59914553, 0.8),
+"transitions": PackedFloat32Array(0.26794332, 2.639015, 0.26794332, 3.0314329, 1),
+"update": 0,
+"values": [Vector2(0.5, 0.25), Vector2(0.4, 0.2), Vector2(0.5, 0.25), Vector2(0.4, 0.2), Vector2(0.5, 0.225)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_gqkur"]
+_data = {
+&"RESET": SubResource("Animation_nfvhy"),
+&"hurt": SubResource("Animation_lldsj"),
+&"idle": SubResource("Animation_domqy"),
+&"kbmult": SubResource("Animation_alf57"),
+&"walk": SubResource("Animation_3ph5a")
+}
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_prwsp"]
+size = Vector2(39, 75)
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_alf57"]
+radius = 307.27512
+
+[node name="dude" type="CharacterBody2D" unique_id=996497016 groups=["dude"]]
+collision_mask = 2
+script = ExtResource("1_4cwxi")
+namelist = Array[StringName]([&"doofus", &"dweeb", &"dork", &"Egghead", &"pointdexter", &"dipstick", &"smartiepants", &"teacher\'s pet", &"nerd", &"loser", &"oaf", &"sucker", &"fool"])
+nerd = true
+
+[node name="Shadow" type="Sprite2D" parent="." unique_id=541740785]
+position = Vector2(1, -4)
+scale = Vector2(0.5, 0.5)
+texture = SubResource("GradientTexture2D_62y41")
+
+[node name="Marker2D" type="Marker2D" parent="." unique_id=1471803267]
+
+[node name="Guy" type="Sprite2D" parent="Marker2D" unique_id=213303058]
+material = SubResource("ShaderMaterial_alf57")
+texture = ExtResource("3_w7x50")
+offset = Vector2(0, -37)
+
+[node name="RichTextLabel" type="RichTextLabel" parent="Marker2D/Guy" unique_id=1863814645]
+clip_contents = false
+offset_left = -304.0
+offset_top = -81.0
+offset_right = 305.00024
+offset_bottom = -41.0
+pivot_offset = Vector2(305, 0)
+theme_override_colors/font_outline_color = Color(0.18039216, 0.13333334, 0.18431373, 1)
+theme_override_colors/font_shadow_color = Color(0.18039216, 0.13333334, 0.18431373, 1)
+theme_override_constants/shadow_outline_size = 10
+theme_override_constants/shadow_offset_x = 2
+theme_override_constants/shadow_offset_y = 2
+theme_override_constants/outline_size = 10
+theme_override_fonts/normal_font = ExtResource("4_njqm8")
+bbcode_enabled = true
+text = "[center]hi"
+
+[node name="TextEdit" type="TextEdit" parent="Marker2D/Guy/RichTextLabel" unique_id=1894367825]
+layout_mode = 0
+offset_left = 464.0
+offset_top = -103.00001
+offset_right = 608.0
+offset_bottom = -38.000008
+scale = Vector2(3, 3)
+pivot_offset = Vector2(69.6864, 33.295776)
+mouse_filter = 2
+theme_override_fonts/font = ExtResource("6_w7x50")
+theme_override_styles/normal = SubResource("StyleBoxEmpty_n8ijn")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_bmrsq")
+theme_override_styles/read_only = SubResource("StyleBoxEmpty_hlk4p")
+
+[node name="MarginContainer" type="MarginContainer" parent="Marker2D/Guy/RichTextLabel/TextEdit" unique_id=1710574939]
+layout_mode = 0
+offset_right = 144.0
+offset_bottom = 66.0
+
+[node name="RichTextLabel" type="RichTextLabel" parent="Marker2D/Guy/RichTextLabel/TextEdit/MarginContainer" unique_id=596139805]
+clip_contents = false
+layout_mode = 2
+mouse_filter = 2
+theme_override_constants/paragraph_separation = -7
+theme_override_fonts/normal_font = ExtResource("6_w7x50")
+theme_override_font_sizes/normal_font_size = 5
+text = "
+\"whats the tangent of 100 rounded to the nearest tenth?\"
+
+
+"
+horizontal_alignment = 1
+
+[node name="TextEdit" type="LineEdit" parent="Marker2D/Guy/RichTextLabel/TextEdit/MarginContainer" unique_id=137960473]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.875, 0.875, 0.875, 1)
+theme_override_colors/font_uneditable_color = Color(0, 0, 0, 1)
+theme_override_colors/font_selected_color = Color(0, 0, 0, 1)
+theme_override_colors/font_placeholder_color = Color(0.78039217, 0.8627451, 0.8156863, 1)
+theme_override_colors/caret_color = Color(0, 0, 0, 1)
+theme_override_colors/selection_color = Color(0, 0, 0, 1)
+theme_override_colors/clear_button_color = Color(0, 0, 0, 1)
+theme_override_colors/clear_button_color_pressed = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("6_w7x50")
+theme_override_font_sizes/font_size = 5
+theme_override_styles/normal = SubResource("StyleBoxEmpty_g581p")
+theme_override_styles/read_only = SubResource("StyleBoxEmpty_nkrs4")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_ftorq")
+placeholder_text = "type answer here"
+alignment = 1
+context_menu_enabled = false
+emoji_menu_enabled = false
+shortcut_keys_enabled = false
+virtual_keyboard_enabled = false
+script = ExtResource("7_n8ijn")
+filter_mode = 5
+metadata/_custom_type_script = "uid://4u2gohsi1mpv"
+
+[node name="ProgressBar" type="ProgressBar" parent="Marker2D/Guy/RichTextLabel/TextEdit/MarginContainer" unique_id=2126600022]
+layout_mode = 2
+size_flags_vertical = 8
+mouse_filter = 2
+theme_override_styles/background = SubResource("StyleBoxFlat_njqm8")
+theme_override_styles/fill = SubResource("StyleBoxFlat_1nwvf")
+max_value = 20.0
+show_percentage = false
+
+[node name="NinePatchRect" type="NinePatchRect" parent="Marker2D/Guy/RichTextLabel/TextEdit" unique_id=80753478]
+z_index = -1
+layout_mode = 0
+offset_right = 144.0
+offset_bottom = 66.0
+texture = ExtResource("7_njqm8")
+region_rect = Rect2(0, 0, 96, 96)
+patch_margin_left = 33
+patch_margin_top = 33
+patch_margin_right = 33
+patch_margin_bottom = 33
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="Marker2D/Guy/RichTextLabel" unique_id=271787188]
+libraries/ = SubResource("AnimationLibrary_n8ijn")
+autoplay = &"maths"
+
+[node name="RichTextLabel" type="RichTextLabel" parent="Marker2D/Guy/RichTextLabel" unique_id=1540507984]
+modulate = Color(1, 1, 1, 0)
+layout_mode = 0
+offset_left = 400.00006
+offset_top = -83.0
+offset_right = 663.0
+offset_bottom = -43.0
+scale = Vector2(2, 2)
+pivot_offset = Vector2(137.75, 13)
+mouse_filter = 2
+theme_override_colors/default_color = Color(0.32941177, 0.49411765, 0.39215687, 1)
+theme_override_fonts/normal_font = ExtResource("6_w7x50")
+bbcode_enabled = true
+text = "+$1000"
+horizontal_alignment = 1
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1830913416]
+position = Vector2(1, -28)
+shape = SubResource("CapsuleShape2D_62y41")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=1524296083]
+libraries/ = SubResource("AnimationLibrary_gqkur")
+
+[node name="AnimationPlayer2" type="AnimationPlayer" parent="." unique_id=572256785]
+libraries/ = SubResource("AnimationLibrary_gqkur")
+
+[node name="AnimationPlayer3" type="AnimationPlayer" parent="." unique_id=854077146]
+libraries/ = SubResource("AnimationLibrary_gqkur")
+speed_scale = 1.15
+
+[node name="Node2D" type="Node2D" parent="." unique_id=31162951]
+position = Vector2(0, -15)
+
+[node name="Timer" type="Timer" parent="." unique_id=21248269]
+wait_time = 0.5
+one_shot = true
+
+[node name="Timer2" type="Timer" parent="." unique_id=159494050]
+wait_time = 2.0
+one_shot = true
+
+[node name="Timer3" type="Timer" parent="." unique_id=1391862636]
+wait_time = 30.0
+autostart = true
+
+[node name="Area2D" type="Area2D" parent="." unique_id=1212579301]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=1154461926]
+position = Vector2(1.5, -37.5)
+shape = SubResource("RectangleShape2D_prwsp")
+
+[node name="Node2D2" type="Node2D" parent="." unique_id=160858412]
+
+[node name="RayCast2D" type="RayCast2D" parent="Node2D2" unique_id=1822314689]
+position = Vector2(0, -15)
+rotation = -1.5707964
+collision_mask = 2
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=135618730]
+visible = false
+position = Vector2(6, -19)
+texture = ExtResource("5_1nwvf")
+
+[node name="Area2D2" type="Area2D" parent="." unique_id=552928164]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D2" unique_id=755215396]
+position = Vector2(1, -28)
+shape = SubResource("CircleShape2D_alf57")
+
+[node name="Timer4" type="Timer" parent="." unique_id=995199626]
+wait_time = 15.0
+
+[node name="Timer5" type="Timer" parent="." unique_id=818919407]
+wait_time = 20.0
+one_shot = true
+
+[connection signal="timeout" from="Timer2" to="." method="_on_timer_2_timeout"]
+[connection signal="timeout" from="Timer3" to="." method="_on_timer_3_timeout"]
+[connection signal="body_entered" from="Area2D" to="." method="_on_area_2d_body_entered"]
+[connection signal="mouse_entered" from="Area2D" to="." method="_on_area_2d_mouse_entered"]
+[connection signal="mouse_exited" from="Area2D" to="." method="_on_area_2d_mouse_exited"]
+[connection signal="body_entered" from="Area2D2" to="." method="_on_area_2d_2_body_entered"]
+[connection signal="timeout" from="Timer4" to="." method="_on_timer_4_timeout"]
+[connection signal="timeout" from="Timer5" to="." method="_on_timer_4_timeout"]

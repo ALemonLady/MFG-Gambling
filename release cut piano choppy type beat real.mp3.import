@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://dqq3kpefutvb0"
+path="res://.godot/imported/release cut piano choppy type beat real.mp3-09fcc459cd39ea9d3c8c3f50eb501cd5.mp3str"
+
+[deps]
+
+source_file="res://release cut piano choppy type beat real.mp3"
+dest_files=["res://.godot/imported/release cut piano choppy type beat real.mp3-09fcc459cd39ea9d3c8c3f50eb501cd5.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

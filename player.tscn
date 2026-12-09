@@ -1,0 +1,454 @@
+[gd_scene format=3 uid="uid://oj0fwqqvnc1n"]
+
+[ext_resource type="Script" uid="uid://hl8m0vc8y170" path="res://player.gd" id="1_i3pqv"]
+[ext_resource type="Texture2D" uid="uid://b2ukytfrt1myh" path="res://player.png" id="2_hqtel"]
+[ext_resource type="FontFile" uid="uid://ceja425qp7cng" path="res://Font_soulsV2_Title-Regular.ttf" id="3_sweqy"]
+[ext_resource type="Script" uid="uid://bpdq0g34illoy" path="res://marker_2d_2.gd" id="4_sweqy"]
+[ext_resource type="Texture2D" uid="uid://ddg18vi7yu1lq" path="res://slaphand.png" id="5_sweqy"]
+
+[sub_resource type="Gradient" id="Gradient_prwsp"]
+interpolation_mode = 1
+colors = PackedColorArray(0, 0, 0, 0.23921569, 0, 0, 0, 0)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_62y41"]
+gradient = SubResource("Gradient_prwsp")
+fill = 1
+fill_from = Vector2(0.50869566, 0.50652176)
+fill_to = Vector2(0.8565217, 0.23260869)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_sweqy"]
+size = Vector2(46, 100)
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_a8rpk"]
+
+[sub_resource type="Animation" id="Animation_nfvhy"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Marker2D/Guy:scale")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(1, 1)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Marker2D/Guy:position")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(0, 0)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("Marker2D/Guy:rotation")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [0.0]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("Shadow:offset")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(0, 0)]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("Shadow:scale")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(0.5, 0.5)]
+}
+tracks/5/type = "value"
+tracks/5/imported = false
+tracks/5/enabled = true
+tracks/5/path = NodePath("Marker2D/Guy/RichTextLabel:position")
+tracks/5/interp = 1
+tracks/5/loop_wrap = true
+tracks/5/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(-304, -81)]
+}
+
+[sub_resource type="Animation" id="Animation_domqy"]
+resource_name = "idle"
+length = 10.0
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Marker2D/Guy:scale")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.10000001, 1),
+"transitions": PackedFloat32Array(0.108818784, 0.1649385, 1),
+"update": 0,
+"values": [Vector2(1, 1), Vector2(1.25, 0.75), Vector2(1, 1)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Marker2D/Guy:position")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(),
+"transitions": PackedFloat32Array(),
+"update": 0,
+"values": []
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("Marker2D/Guy:rotation")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(0.26794338),
+"update": 0,
+"values": [0.0]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("Shadow:offset")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(0.28717452),
+"update": 0,
+"values": [Vector2(0, 0)]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("Shadow:scale")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(0.26794332),
+"update": 0,
+"values": [Vector2(0.5, 0.25)]
+}
+tracks/5/type = "value"
+tracks/5/imported = false
+tracks/5/enabled = true
+tracks/5/path = NodePath("Marker2D/Guy/RichTextLabel:position")
+tracks/5/interp = 1
+tracks/5/loop_wrap = true
+tracks/5/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(-305, -91)]
+}
+
+[sub_resource type="Animation" id="Animation_3ph5a"]
+resource_name = "walk"
+length = 0.8
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Marker2D/Guy:scale")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.2, 0.39999998, 0.6, 0.8),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1),
+"update": 0,
+"values": [Vector2(1, 1), Vector2(1, 1), Vector2(1, 1), Vector2(1, 1), Vector2(1, 1)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Marker2D/Guy:position")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.19999999, 0.39999998, 0.6, 0.8),
+"transitions": PackedFloat32Array(0.26794338, 4.287095, 0.26794338, 3.7321315, 4.287095),
+"update": 0,
+"values": [Vector2(0, 0), Vector2(0, -15), Vector2(0, 0), Vector2(0, -15), Vector2(0, 0)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("Marker2D/Guy:rotation")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0, 0.19999999, 0.39999998, 0.6, 0.8),
+"transitions": PackedFloat32Array(0.26794338, 1.6245049, 0.26794338, 2.143547, 1.6245049),
+"update": 0,
+"values": [0.0, 0.2617993877991494, 0.0, -0.2617993877991494, 0.0]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("Shadow:offset")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0, 0.2, 0.4, 0.6, 0.8),
+"transitions": PackedFloat32Array(0.28717452, 2.143547, 0.37892905, 2.6390157, 1),
+"update": 0,
+"values": [Vector2(0, 0), Vector2(5, 0), Vector2(0, 0), Vector2(-5, 0), Vector2(0, 0)]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("Shadow:scale")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(0, 0.19914556, 0.4, 0.59914553, 0.8),
+"transitions": PackedFloat32Array(0.26794332, 2.639015, 0.26794332, 3.0314329, 1),
+"update": 0,
+"values": [Vector2(0.5, 0.25), Vector2(0.4, 0.2), Vector2(0.5, 0.25), Vector2(0.4, 0.2), Vector2(0.5, 0.225)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_gqkur"]
+_data = {
+&"RESET": SubResource("Animation_nfvhy"),
+&"idle": SubResource("Animation_domqy"),
+&"walk": SubResource("Animation_3ph5a")
+}
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_prwsp"]
+size = Vector2(20, 59)
+
+[sub_resource type="Animation" id="Animation_2hs0m"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Marker2D/Guy/Marker2D2/Sprite2D:rotation")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [0.0]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Marker2D/Guy/Marker2D2/Slapbox/CollisionShape2D:disabled")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("Marker2D/Guy/Marker2D2/Sprite2D:visible")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("Marker2D/Guy/Marker2D2/Sprite2D:modulate")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 1)]
+}
+
+[sub_resource type="Animation" id="Animation_sweqy"]
+resource_name = "slap"
+length = 0.5
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Marker2D/Guy/Marker2D2/Sprite2D:rotation")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.5),
+"transitions": PackedFloat32Array(0.2030631, 5.278033),
+"update": 0,
+"values": [-1.1344640137963142, 1.2217304763960306]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Marker2D/Guy/Marker2D2/Slapbox/CollisionShape2D:disabled")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.014012132, 0.06666666, 0.086858034),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 1,
+"values": [true, false, false, true]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("Marker2D/Guy/Marker2D2/Sprite2D:visible")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0, 0.5),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [true, false]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("Marker2D/Guy/Marker2D2/Sprite2D:modulate")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0, 0.43333334, 0.5),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 1), Color(1, 1, 1, 1), Color(1, 1, 1, 0)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_2hs0m"]
+_data = {
+&"RESET": SubResource("Animation_2hs0m"),
+&"slap": SubResource("Animation_sweqy")
+}
+
+[node name="dude" type="CharacterBody2D" unique_id=996497016]
+collision_layer = 0
+collision_mask = 4
+script = ExtResource("1_i3pqv")
+
+[node name="Shadow" type="Sprite2D" parent="." unique_id=541740785]
+position = Vector2(1, -4)
+scale = Vector2(0.5, 0.5)
+texture = SubResource("GradientTexture2D_62y41")
+
+[node name="Marker2D" type="Marker2D" parent="." unique_id=1471803267]
+scale = Vector2(-1, 1)
+
+[node name="Guy" type="Sprite2D" parent="Marker2D" unique_id=213303058]
+texture = ExtResource("2_hqtel")
+offset = Vector2(0, -37)
+
+[node name="RichTextLabel" type="RichTextLabel" parent="Marker2D/Guy" unique_id=1863814645]
+clip_contents = false
+offset_left = -304.0
+offset_top = -81.0
+offset_right = 305.00024
+offset_bottom = -41.0
+pivot_offset = Vector2(305, 0)
+theme_override_colors/font_outline_color = Color(0.18039216, 0.13333334, 0.18431373, 1)
+theme_override_colors/font_shadow_color = Color(0.18039216, 0.13333334, 0.18431373, 1)
+theme_override_constants/shadow_outline_size = 10
+theme_override_constants/shadow_offset_x = 2
+theme_override_constants/shadow_offset_y = 2
+theme_override_constants/outline_size = 10
+theme_override_fonts/normal_font = ExtResource("3_sweqy")
+bbcode_enabled = true
+text = "[center][rainbow freq=0.3]YOU!"
+
+[node name="Marker2D2" type="Marker2D" parent="Marker2D/Guy" unique_id=1142055919]
+position = Vector2(-1, -22)
+rotation = 3.1415927
+scale = Vector2(1, -1)
+script = ExtResource("4_sweqy")
+
+[node name="Sprite2D" type="Sprite2D" parent="Marker2D/Guy/Marker2D2" unique_id=1562929537]
+visible = false
+position = Vector2(0.09625435, 0.05398178)
+texture = ExtResource("5_sweqy")
+offset = Vector2(40, -1.054)
+flip_h = true
+
+[node name="Slapbox" type="Area2D" parent="Marker2D/Guy/Marker2D2" unique_id=1829996200 groups=["slappy"]]
+position = Vector2(49, -2.9999962)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Marker2D/Guy/Marker2D2/Slapbox" unique_id=1194359626]
+position = Vector2(-18.000008, 0.9999981)
+scale = Vector2(0.99999994, 0.99999994)
+shape = SubResource("RectangleShape2D_sweqy")
+disabled = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1830913416]
+visible = false
+shape = SubResource("CircleShape2D_a8rpk")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=1524296083]
+libraries/ = SubResource("AnimationLibrary_gqkur")
+
+[node name="Node2D" type="Node2D" parent="." unique_id=31162951]
+position = Vector2(0, -15)
+
+[node name="Timer" type="Timer" parent="." unique_id=21248269]
+wait_time = 0.15
+one_shot = true
+
+[node name="Timer2" type="Timer" parent="." unique_id=159494050]
+wait_time = 2.0
+one_shot = true
+
+[node name="Area2D" type="Area2D" parent="." unique_id=1212579301]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=1154461926]
+position = Vector2(0, -29.5)
+shape = SubResource("RectangleShape2D_prwsp")
+
+[node name="Node2D2" type="Node2D" parent="." unique_id=160858412]
+visible = false
+
+[node name="RayCast2D" type="RayCast2D" parent="Node2D2" unique_id=1822314689]
+position = Vector2(0, -15)
+rotation = -1.5707964
+collision_mask = 2
+
+[node name="AnimationPlayer2" type="AnimationPlayer" parent="." unique_id=1621041343]
+libraries/ = SubResource("AnimationLibrary_2hs0m")
+speed_scale = 1.5
+
+[connection signal="body_entered" from="Marker2D/Guy/Marker2D2/Slapbox" to="." method="_on_slapbox_body_entered"]
+[connection signal="timeout" from="Timer2" to="." method="_on_timer_2_timeout"]
+[connection signal="mouse_entered" from="Area2D" to="." method="_on_area_2d_mouse_entered"]
+[connection signal="mouse_exited" from="Area2D" to="." method="_on_area_2d_mouse_exited"]

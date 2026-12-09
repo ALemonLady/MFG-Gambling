@@ -1,0 +1,31 @@
+[gd_scene format=3 uid="uid://lfb34h25mwnh"]
+
+[ext_resource type="Script" uid="uid://bs2yi4ngkn7w4" path="res://dvd_logo.gd" id="1_h26bw"]
+[ext_resource type="Texture2D" uid="uid://bunde21xan0jr" path="res://dvd logo.png" id="1_ocf8a"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_h26bw"]
+size = Vector2(216, 101)
+
+[node name="DVD Logo" type="CharacterBody2D" unique_id=1234990191]
+collision_layer = 8
+collision_mask = 8
+script = ExtResource("1_h26bw")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=582726644]
+z_index = 1000
+scale = Vector2(2.5, 2.5)
+texture = ExtResource("1_ocf8a")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1768709693]
+z_index = 1000
+position = Vector2(0, -0.5)
+scale = Vector2(2.5, 2.5)
+shape = SubResource("RectangleShape2D_h26bw")
+
+[node name="Control" type="Control" parent="." unique_id=2103988618]
+layout_mode = 3
+anchors_preset = 0
+offset_left = -108.0
+offset_top = -51.0
+offset_right = 108.0
+offset_bottom = 50.0
