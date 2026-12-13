@@ -1,0 +1,476 @@
+[gd_scene format=3 uid="uid://cdycwyofhay37"]
+
+[ext_resource type="Script" uid="uid://mcj4tkcym0vi" path="res://newsreport.gd" id="1_53vuq"]
+[ext_resource type="Texture2D" uid="uid://8lwqp66dgu3g" path="res://reportbg.png" id="1_ql088"]
+[ext_resource type="Texture2D" uid="uid://doi54ifimexb6" path="res://kingreport.png" id="2_2gcqk"]
+[ext_resource type="Script" uid="uid://dg857sr7inof5" path="res://interview_resource.gd" id="2_oq0b5"]
+[ext_resource type="Texture2D" uid="uid://d0732drce1req" path="res://report.png" id="3_53vuq"]
+[ext_resource type="AudioStream" uid="uid://beyg8l7ysgf6m" path="res://q1n.mp3" id="3_n30uw"]
+[ext_resource type="AudioStream" uid="uid://b1l5drm13sikq" path="res://q1y.mp3" id="4_c7dew"]
+[ext_resource type="Texture2D" uid="uid://7x12sygctshu" path="res://reportline.png" id="4_oq0b5"]
+[ext_resource type="FontFile" uid="uid://boradci55pijf" path="res://Unnamed.fnt" id="5_7ybet"]
+[ext_resource type="AudioStream" uid="uid://cw4pmtdprypnl" path="res://q1.mp3" id="5_jq6cn"]
+[ext_resource type="AudioStream" uid="uid://fqv0b24mw356" path="res://q2n.mp3" id="6_xhuw7"]
+[ext_resource type="AudioStream" uid="uid://c7tbublknwmnf" path="res://q2y.mp3" id="7_qkpdn"]
+[ext_resource type="AudioStream" uid="uid://dqp2334avycrq" path="res://q2.mp3" id="8_ojvw2"]
+[ext_resource type="AudioStream" uid="uid://dj70s7fwrhgif" path="res://q3n.mp3" id="9_ftkw4"]
+[ext_resource type="AudioStream" uid="uid://bera76imc0rxi" path="res://q3y.mp3" id="10_3alyk"]
+[ext_resource type="AudioStream" uid="uid://bsuh2rmthkynu" path="res://q3.mp3" id="11_iv1hu"]
+[ext_resource type="AudioStream" uid="uid://cobw8mfutslok" path="res://q4n.mp3" id="12_3xaxu"]
+[ext_resource type="AudioStream" uid="uid://dii7yfl1f6re7" path="res://q4y.mp3" id="13_aoq0b"]
+[ext_resource type="AudioStream" uid="uid://deifhi34dfpco" path="res://q4.mp3" id="14_1o5r1"]
+[ext_resource type="AudioStream" uid="uid://qart5gij3ubw" path="res://q5n.mp3" id="15_pty65"]
+[ext_resource type="AudioStream" uid="uid://cc6gol64kfqd3" path="res://q5y.mp3" id="16_4fqny"]
+[ext_resource type="AudioStream" uid="uid://bocnmgspmsw20" path="res://q5.mp3" id="17_qto6g"]
+[ext_resource type="AudioStream" uid="uid://6ojjnvjqltqh" path="res://q6n.mp3" id="18_j5j0m"]
+[ext_resource type="AudioStream" uid="uid://crdkue0bnqda8" path="res://q6y.mp3" id="19_trmsc"]
+[ext_resource type="AudioStream" uid="uid://bt1r0m5ue81eh" path="res://q6.mp3" id="20_naw78"]
+[ext_resource type="AudioStream" uid="uid://cv2slu1gmdlae" path="res://q7n.mp3" id="21_75hry"]
+[ext_resource type="AudioStream" uid="uid://c15la4tkrnq6u" path="res://q7y.mp3" id="22_hhyqh"]
+[ext_resource type="AudioStream" uid="uid://bjpbc8cdnys1b" path="res://q7.mp3" id="23_didd6"]
+[ext_resource type="AudioStream" uid="uid://b6hj7vl3gcfeu" path="res://q10y.mp3" id="24_jwaca"]
+[ext_resource type="AudioStream" uid="uid://cley4ecb05frc" path="res://q8y.mp3" id="25_owr5n"]
+[ext_resource type="AudioStream" uid="uid://dxm4llargakgy" path="res://q8.mp3" id="26_f6xxc"]
+[ext_resource type="AudioStream" uid="uid://dr4r86jexo2ew" path="res://q10n.mp3" id="27_5ejfk"]
+[ext_resource type="AudioStream" uid="uid://3wigkqedkie0" path="res://q9.mp3" id="28_jm4ei"]
+[ext_resource type="AudioStream" uid="uid://cteqpb06gpgb8" path="res://q11n.mp3" id="29_pxfa3"]
+[ext_resource type="AudioStream" uid="uid://cxhb44vpbuprm" path="res://q11.mp3" id="30_xgel4"]
+[ext_resource type="AudioStream" uid="uid://bp7pputk7n6yg" path="res://q12n.mp3" id="31_6ytlc"]
+[ext_resource type="AudioStream" uid="uid://cmqfn4g66lq3n" path="res://q12y.mp3" id="32_v2w3r"]
+[ext_resource type="AudioStream" uid="uid://djxtuksotbrnv" path="res://q12.mp3" id="33_j8cto"]
+[ext_resource type="AudioStream" uid="uid://vg6e8vdrkm5v" path="res://q13n.mp3" id="34_3lcqf"]
+[ext_resource type="AudioStream" uid="uid://duweftexl2w8p" path="res://q13.mp3" id="35_s0uv0"]
+[ext_resource type="AudioStream" uid="uid://mocsbm0m2lqv" path="res://q14n.mp3" id="36_coib0"]
+[ext_resource type="AudioStream" uid="uid://bi0kkcq4gbpgr" path="res://q14y.mp3" id="37_14nwm"]
+[ext_resource type="AudioStream" uid="uid://d146gehssuiip" path="res://q14.mp3" id="38_yqux0"]
+[ext_resource type="AudioStream" uid="uid://bfc1uhp4rl260" path="res://q15n.mp3" id="39_k62ib"]
+[ext_resource type="AudioStream" uid="uid://3a2nubtm3wds" path="res://q15y.mp3" id="40_4elah"]
+[ext_resource type="AudioStream" uid="uid://c883o8gatognw" path="res://q15.mp3" id="41_puis7"]
+[ext_resource type="AudioStream" uid="uid://bmrr2ltha7ufr" path="res://q16n.mp3" id="42_s1ssh"]
+[ext_resource type="AudioStream" uid="uid://cym7lvhtaydxr" path="res://q16y.mp3" id="43_mi7om"]
+[ext_resource type="AudioStream" uid="uid://cdukmy7t7gxnx" path="res://q16.mp3" id="44_uuxfx"]
+[ext_resource type="AudioStream" uid="uid://bb1pa6inc6iit" path="res://q17n.mp3" id="45_fs3ka"]
+[ext_resource type="AudioStream" uid="uid://c5yq6c7umos56" path="res://q17y.mp3" id="46_knni8"]
+[ext_resource type="AudioStream" uid="uid://dp8d3d53qyla7" path="res://q18n.mp3" id="47_3bh54"]
+[ext_resource type="AudioStream" uid="uid://dkoiq1et36pdm" path="res://q17.mp3" id="47_ojvw2"]
+[ext_resource type="AudioStream" uid="uid://db87qocydlk5" path="res://q18y.mp3" id="48_80sdm"]
+[ext_resource type="AudioStream" uid="uid://bj14ucks2a1qq" path="res://q18.mp3" id="49_651sy"]
+[ext_resource type="AudioStream" uid="uid://dqmnhevbmfcwj" path="res://q19n.mp3" id="50_rx3n5"]
+[ext_resource type="AudioStream" uid="uid://bry5f4mpbw5sn" path="res://q19y.mp3" id="51_wp6tu"]
+[ext_resource type="AudioStream" uid="uid://odr2bx8a0ttn" path="res://q19.mp3" id="52_qhq4u"]
+[ext_resource type="AudioStream" uid="uid://b1tpabbmn1fio" path="res://q20n.mp3" id="53_8tawm"]
+[ext_resource type="AudioStream" uid="uid://dg6q156wq1jmt" path="res://q20y.mp3" id="54_1xcky"]
+[ext_resource type="AudioStream" uid="uid://cd5iyc2lylp66" path="res://q20.mp3" id="55_fy0l2"]
+[ext_resource type="AudioStream" uid="uid://bixtb0mnl7xlk" path="res://q21n.mp3" id="56_sahuo"]
+[ext_resource type="AudioStream" uid="uid://cpqkibmyyxeu7" path="res://q21y.mp3" id="57_g3vj4"]
+[ext_resource type="AudioStream" uid="uid://dsc5jr1gf2ecv" path="res://q21.mp3" id="58_455oh"]
+[ext_resource type="AudioStream" uid="uid://dcj6frh7a8bkf" path="res://q22n.mp3" id="59_sgxjc"]
+[ext_resource type="AudioStream" uid="uid://b7pewftfngfft" path="res://q22y.mp3" id="60_s8eke"]
+[ext_resource type="AudioStream" uid="uid://b2d1wmx8nrjel" path="res://q22.mp3" id="61_fyg6l"]
+[ext_resource type="AudioStream" uid="uid://d16ucccdis6ua" path="res://yes.mp3" id="67_jq6cn"]
+[ext_resource type="AudioStream" uid="uid://1130qob3ebcy" path="res://no.mp3" id="68_xhuw7"]
+[ext_resource type="AudioStream" uid="uid://bcd4mn1ef2f5t" path="res://boo.mp3" id="69_qkpdn"]
+[ext_resource type="AudioStream" uid="uid://bui0wfhtybqem" path="res://happy.mp3" id="70_ojvw2"]
+
+[sub_resource type="Resource" id="Resource_7ybet"]
+script = ExtResource("2_oq0b5")
+text = "What's your opinion on generative AI?"
+answer = "n"
+response_y = "Oh ok epic games"
+response_n = "Wow cool thanks"
+text_audio = ExtResource("5_jq6cn")
+response_y_audio = ExtResource("4_c7dew")
+response_n_audio = ExtResource("3_n30uw")
+metadata/_custom_type_script = "uid://dg857sr7inof5"
+
+[sub_resource type="Resource" id="Resource_s8n61"]
+script = ExtResource("2_oq0b5")
+text = "Are you the king?"
+answer = "y"
+response_y = "Ok just checking"
+response_n = "Whoops wrong person I guess"
+text_audio = ExtResource("8_ojvw2")
+response_y_audio = ExtResource("7_qkpdn")
+response_n_audio = ExtResource("6_xhuw7")
+metadata/_custom_type_script = "uid://dg857sr7inof5"
+
+[sub_resource type="Resource" id="Resource_0uu73"]
+script = ExtResource("2_oq0b5")
+text = "Is the economy doing good?"
+answer = "y"
+response_y = "Ok tell him I said hi"
+response_n = "Oh no thats bad"
+text_audio = ExtResource("11_iv1hu")
+response_y_audio = ExtResource("10_3alyk")
+response_n_audio = ExtResource("9_ftkw4")
+metadata/_custom_type_script = "uid://dg857sr7inof5"
+
+[sub_resource type="Resource" id="Resource_wrt4r"]
+script = ExtResource("2_oq0b5")
+text = "What does y - e - s spell? I don't know. Help."
+answer = "y"
+response_y = "Oh ok that makes a lot of sense"
+response_n = "You sure? That doesnt sound like it at all!"
+text_audio = ExtResource("14_1o5r1")
+response_y_audio = ExtResource("13_aoq0b")
+response_n_audio = ExtResource("12_3xaxu")
+metadata/_custom_type_script = "uid://dg857sr7inof5"
+
+[sub_resource type="Resource" id="Resource_owl77"]
+script = ExtResource("2_oq0b5")
+text = "Are you intentionally killing us for profit?"
+answer = "n"
+response_y = "Oh well have fun with that I think I'm safe maybe"
+response_n = "Oh thats good I thought you were"
+text_audio = ExtResource("17_qto6g")
+response_y_audio = ExtResource("16_4fqny")
+response_n_audio = ExtResource("15_pty65")
+metadata/_custom_type_script = "uid://dg857sr7inof5"
+
+[sub_resource type="Resource" id="Resource_xk2et"]
+script = ExtResource("2_oq0b5")
+text = "Are you a worthy king?"
+answer = "y"
+response_y = "I hope so..."
+response_n = "Why don't we just go ahead and impeach you then, huh?"
+text_audio = ExtResource("20_naw78")
+response_y_audio = ExtResource("19_trmsc")
+response_n_audio = ExtResource("18_j5j0m")
+metadata/_custom_type_script = "uid://dg857sr7inof5"
+
+[sub_resource type="Resource" id="Resource_jyjrw"]
+script = ExtResource("2_oq0b5")
+text = "Are you buying us from somewhere?"
+answer = "y"
+response_y = "Ok yeah I knew that but I just wanted to know if you knew that."
+response_n = "You are just lying now literally I see your ui man come on"
+text_audio = ExtResource("23_didd6")
+response_y_audio = ExtResource("22_hhyqh")
+response_n_audio = ExtResource("21_75hry")
+metadata/_custom_type_script = "uid://dg857sr7inof5"
+
+[sub_resource type="Resource" id="Resource_3eapn"]
+script = ExtResource("2_oq0b5")
+text = "What rhymes with go?"
+answer = "n"
+response_y = "no it doesnt "
+response_n = "yes it does indeed good job"
+text_audio = ExtResource("26_f6xxc")
+response_y_audio = ExtResource("25_owr5n")
+response_n_audio = ExtResource("24_jwaca")
+metadata/_custom_type_script = "uid://dg857sr7inof5"
+
+[sub_resource type="Resource" id="Resource_uwy3u"]
+script = ExtResource("2_oq0b5")
+text = "what rhymes with dress?"
+answer = "y"
+response_y = "yes it does indeed good job"
+response_n = "no it doesnt you fail rhyme school"
+text_audio = ExtResource("28_jm4ei")
+response_y_audio = ExtResource("24_jwaca")
+response_n_audio = ExtResource("27_5ejfk")
+metadata/_custom_type_script = "uid://dg857sr7inof5"
+
+[sub_resource type="Resource" id="Resource_t7kwo"]
+script = ExtResource("2_oq0b5")
+text = "Are you going to fix this kindom?"
+answer = "y"
+response_y = "I hope so..."
+response_n = "Literally why are you the king oh my god "
+text_audio = ExtResource("30_xgel4")
+response_y_audio = ExtResource("19_trmsc")
+response_n_audio = ExtResource("29_pxfa3")
+metadata/_custom_type_script = "uid://dg857sr7inof5"
+
+[sub_resource type="Resource" id="Resource_ahukt"]
+script = ExtResource("2_oq0b5")
+text = "[tornado]You like my text effect?"
+answer = "y"
+response_y = "[tornado]Thanks, Mr King!"
+response_n = "[tornado]aww man I tried so hard to make it for you though"
+text_audio = ExtResource("33_j8cto")
+response_y_audio = ExtResource("32_v2w3r")
+response_n_audio = ExtResource("31_6ytlc")
+metadata/_custom_type_script = "uid://dg857sr7inof5"
+
+[sub_resource type="Resource" id="Resource_clddi"]
+script = ExtResource("2_oq0b5")
+text = "[color=green]Is this text green?"
+answer = "y"
+response_y = "[color=green]yeah it does im green"
+response_n = "[color=green]Are you colorblind or something?"
+text_audio = ExtResource("35_s0uv0")
+response_n_audio = ExtResource("34_3lcqf")
+metadata/_custom_type_script = "uid://dg857sr7inof5"
+
+[sub_resource type="Resource" id="Resource_ipsuq"]
+script = ExtResource("2_oq0b5")
+text = "Is this game's name Non-Worthy King?"
+answer = "n"
+response_y = "Wow its actually unworthy king"
+response_n = "Yeah it isn't its actually unworthy king good job"
+text_audio = ExtResource("38_yqux0")
+response_y_audio = ExtResource("37_14nwm")
+response_n_audio = ExtResource("36_coib0")
+metadata/_custom_type_script = "uid://dg857sr7inof5"
+
+[sub_resource type="Resource" id="Resource_ls20e"]
+script = ExtResource("2_oq0b5")
+text = "Was this game made for a game jam?"
+answer = "y"
+response_y = "Yeah it was. Mace Face Games Gambler's Jam Baby!"
+response_n = "You think Lemon would just release this short of a game?"
+text_audio = ExtResource("41_puis7")
+response_y_audio = ExtResource("40_4elah")
+response_n_audio = ExtResource("39_k62ib")
+metadata/_custom_type_script = "uid://dg857sr7inof5"
+
+[sub_resource type="Resource" id="Resource_0oq5d"]
+script = ExtResource("2_oq0b5")
+text = "Is the ad \"Horizontal Jobs\" In this game?"
+answer = "n"
+response_y = "Yeah you're so righ- NO OBVIOUSLY YOU're wrong"
+response_n = "yeah you got it it's actually diagonal jobs"
+text_audio = ExtResource("44_uuxfx")
+response_y_audio = ExtResource("43_mi7om")
+response_n_audio = ExtResource("42_s1ssh")
+metadata/_custom_type_script = "uid://dg857sr7inof5"
+
+[sub_resource type="Resource" id="Resource_414bg"]
+script = ExtResource("2_oq0b5")
+text = "Is Bloodshot OST- Title a song in this game?"
+answer = "y"
+response_y = "Yeah it is"
+response_n = "No, It's here. It's here before BLOOdshot even has it actually"
+text_audio = ExtResource("47_ojvw2")
+response_y_audio = ExtResource("46_knni8")
+response_n_audio = ExtResource("45_fs3ka")
+metadata/_custom_type_script = "uid://dg857sr7inof5"
+
+[sub_resource type="Resource" id="Resource_1vsic"]
+script = ExtResource("2_oq0b5")
+text = "Whats in the middle of snow?"
+answer = "n"
+response_y = "You seriously think snow is spelled like syesw? really?"
+response_n = "Yes! ... I mean no. No is the right answer."
+text_audio = ExtResource("49_651sy")
+response_y_audio = ExtResource("48_80sdm")
+response_n_audio = ExtResource("47_3bh54")
+metadata/_custom_type_script = "uid://dg857sr7inof5"
+
+[sub_resource type="Resource" id="Resource_2l276"]
+script = ExtResource("2_oq0b5")
+text = "Are there 23 songs in this game?"
+answer = "n"
+response_y = "No, There are 22!! HAHAHAHAAH"
+response_n = "Yeah there are actually 22 good job"
+text_audio = ExtResource("52_qhq4u")
+response_y_audio = ExtResource("51_wp6tu")
+response_n_audio = ExtResource("50_rx3n5")
+metadata/_custom_type_script = "uid://dg857sr7inof5"
+
+[sub_resource type="Resource" id="Resource_bc5vd"]
+script = ExtResource("2_oq0b5")
+text = "Was the first upgrade you bought called \"Dude\"?"
+answer = "n"
+response_y = "It was called civillian. How could you forgot something like that? "
+response_n = "Yeah it was called civillian good job."
+text_audio = ExtResource("55_fy0l2")
+response_y_audio = ExtResource("54_1xcky")
+response_n_audio = ExtResource("53_8tawm")
+metadata/_custom_type_script = "uid://dg857sr7inof5"
+
+[sub_resource type="Resource" id="Resource_420t4"]
+script = ExtResource("2_oq0b5")
+text = "Was Click (Adam Sandler) Released in 2006?"
+answer = "y"
+response_y = "Yeah it was. Man I love that movie it's so cool"
+response_n = "No it actaully was. Wow fake fan right here."
+text_audio = ExtResource("58_455oh")
+response_y_audio = ExtResource("57_g3vj4")
+response_n_audio = ExtResource("56_sahuo")
+metadata/_custom_type_script = "uid://dg857sr7inof5"
+
+[sub_resource type="Resource" id="Resource_2rfxx"]
+script = ExtResource("2_oq0b5")
+text = "Is burt one of the names that your civillians can have?"
+answer = "n"
+response_y = "No, that would be bert. Common mistake."
+response_n = "No, but adam sandler is one of them!"
+text_audio = ExtResource("61_fyg6l")
+response_y_audio = ExtResource("60_s8eke")
+response_n_audio = ExtResource("59_sgxjc")
+metadata/_custom_type_script = "uid://dg857sr7inof5"
+
+[sub_resource type="Animation" id="Animation_s8n61"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Sprite2D2:offset")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(0, 0)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Sprite2D4:offset")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(0, 0)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("RichTextLabel:visible_ratio")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [1.0]
+}
+
+[sub_resource type="Animation" id="Animation_ql088"]
+resource_name = "reportertalk"
+length = 2.0
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Sprite2D4:offset")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.1, 0.19999999, 0.3, 0.39999998, 0.5, 0.6, 0.6999999, 0.8, 0.90000004),
+"transitions": PackedFloat32Array(1000000, 1000000, 1000000, 1000000, 1000000, 1000000, 1000000, 1000000, 1000000, 1000000),
+"update": 0,
+"values": [Vector2(0, 0), Vector2(0, -5), Vector2(0, 0), Vector2(0, -5), Vector2(0, 0), Vector2(0, -5), Vector2(0, 0), Vector2(0, -5), Vector2(0, 0), Vector2(0, -5)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("RichTextLabel:visible_ratio")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 1),
+"transitions": PackedFloat32Array(0.7578582, 1),
+"update": 0,
+"values": [0.0, 1.0]
+}
+
+[sub_resource type="Animation" id="Animation_0uu73"]
+resource_name = "yesno"
+length = 0.5
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Sprite2D2:offset")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.5),
+"transitions": PackedFloat32Array(0.23325822, 1),
+"update": 0,
+"values": [Vector2(0, -5), Vector2(0, 0)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_wrt4r"]
+_data = {
+&"RESET": SubResource("Animation_s8n61"),
+&"reportertalk": SubResource("Animation_ql088"),
+&"yesno": SubResource("Animation_0uu73")
+}
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_53vuq"]
+bg_color = Color(0.18039216, 0.13333334, 0.18431373, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_oq0b5"]
+bg_color = Color(0.9764706, 0.7607843, 0.16862746, 1)
+
+[node name="News" type="Control" unique_id=1531599133]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 250.0
+offset_bottom = 150.0
+script = ExtResource("1_53vuq")
+reports = Array[ExtResource("2_oq0b5")]([SubResource("Resource_7ybet"), SubResource("Resource_s8n61"), SubResource("Resource_0uu73"), SubResource("Resource_wrt4r"), SubResource("Resource_owl77"), SubResource("Resource_xk2et"), SubResource("Resource_jyjrw"), SubResource("Resource_3eapn"), SubResource("Resource_uwy3u"), SubResource("Resource_t7kwo"), SubResource("Resource_ahukt"), SubResource("Resource_clddi"), SubResource("Resource_ipsuq"), SubResource("Resource_ls20e"), SubResource("Resource_0oq5d"), SubResource("Resource_414bg"), SubResource("Resource_1vsic"), SubResource("Resource_2l276"), SubResource("Resource_bc5vd"), SubResource("Resource_420t4"), SubResource("Resource_2rfxx")])
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=36465464]
+position = Vector2(125, 75)
+texture = ExtResource("1_ql088")
+
+[node name="Sprite2D2" type="Sprite2D" parent="." unique_id=1436938656]
+position = Vector2(125, 75)
+texture = ExtResource("2_2gcqk")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=752581689]
+libraries/ = SubResource("AnimationLibrary_wrt4r")
+
+[node name="Sprite2D4" type="Sprite2D" parent="." unique_id=1933767141]
+position = Vector2(125, 75)
+texture = ExtResource("3_53vuq")
+
+[node name="Sprite2D3" type="Sprite2D" parent="." unique_id=737330882]
+position = Vector2(125, 75)
+texture = ExtResource("4_oq0b5")
+
+[node name="RichTextLabel" type="RichTextLabel" parent="." unique_id=1388036845]
+layout_mode = 0
+offset_left = 105.0
+offset_top = 10.0
+offset_right = 227.0
+offset_bottom = 45.0
+theme_override_fonts/normal_font = ExtResource("5_7ybet")
+theme_override_font_sizes/normal_font_size = 6
+bbcode_enabled = true
+text = "asdhasjkdhaskjdhaksdhakshdakshdkahdakhdakh"
+scroll_active = false
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="ProgressBar" type="ProgressBar" parent="." unique_id=856447160]
+layout_mode = 0
+offset_top = 150.0
+offset_right = 250.0
+offset_bottom = 154.0
+size_flags_vertical = 8
+mouse_filter = 2
+theme_override_styles/background = SubResource("StyleBoxFlat_53vuq")
+theme_override_styles/fill = SubResource("StyleBoxFlat_oq0b5")
+max_value = 3.0
+value = 1.5
+show_percentage = false
+
+[node name="Timer" type="Timer" parent="." unique_id=149630672]
+wait_time = 5.0
+one_shot = true
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=1811920464]
+stream = ExtResource("67_jq6cn")
+volume_db = 10.0
+
+[node name="AudioStreamPlayer2" type="AudioStreamPlayer" parent="." unique_id=1074890087]
+stream = ExtResource("68_xhuw7")
+volume_db = 10.0
+
+[node name="AudioStreamPlayer3" type="AudioStreamPlayer" parent="." unique_id=245053990]
+volume_db = 5.0
+
+[node name="AudioStreamPlayer4" type="AudioStreamPlayer" parent="." unique_id=1127105865]
+stream = ExtResource("69_qkpdn")
+
+[node name="AudioStreamPlayer5" type="AudioStreamPlayer" parent="." unique_id=944156129]
+stream = ExtResource("70_ojvw2")
+
+[connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]

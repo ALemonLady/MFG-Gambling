@@ -1,0 +1,185 @@
+[gd_scene format=3 uid="uid://cvi3tksoyohvw"]
+
+[ext_resource type="Script" uid="uid://bc4fffacexe2v" path="res://burga.gd" id="1_vdo56"]
+[ext_resource type="Texture2D" uid="uid://ct37t36kl2xcs" path="res://bugra-Sheet.png" id="2_gy7s7"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_04oio"]
+radius = 16.0
+
+[sub_resource type="Animation" id="Animation_gy7s7"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Sprite2D:scale")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(1, 1)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Sprite2D:position")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(4, 61)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("Shadow:scale")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(1, 0.5)]
+}
+
+[sub_resource type="Animation" id="Animation_bl11k"]
+resource_name = "idle"
+length = 10.0
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Sprite2D:scale")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.19999999),
+"transitions": PackedFloat32Array(0.2871746, 1),
+"update": 0,
+"values": [Vector2(1.5, 0.5), Vector2(1, 1)]
+}
+
+[sub_resource type="Animation" id="Animation_04oio"]
+resource_name = "new_animation"
+length = 0.5
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Sprite2D:scale")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.36666667, 0.5),
+"transitions": PackedFloat32Array(1000000, 0.5358868, 0.15389313),
+"update": 0,
+"values": [Vector2(1, 1), Vector2(1.5, 0.5), Vector2(1, 1)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Sprite2D:position")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.36666667),
+"transitions": PackedFloat32Array(1.4142128, 0.28717464),
+"update": 0,
+"values": [Vector2(4, -2000), Vector2(4, 61)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("Shadow:scale")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0, 0.36666667),
+"transitions": PackedFloat32Array(1.1486982, 1),
+"update": 0,
+"values": [Vector2(0, 0), Vector2(1, 0.5)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_fa7bs"]
+_data = {
+&"RESET": SubResource("Animation_gy7s7"),
+&"idle": SubResource("Animation_bl11k"),
+&"new_animation": SubResource("Animation_04oio")
+}
+
+[sub_resource type="Gradient" id="Gradient_prwsp"]
+interpolation_mode = 1
+colors = PackedColorArray(0, 0, 0, 0.23921569, 0, 0, 0, 0)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_gy7s7"]
+gradient = SubResource("Gradient_prwsp")
+fill = 1
+fill_from = Vector2(0.50869566, 0.50652176)
+fill_to = Vector2(0.8565217, 0.23260869)
+
+[sub_resource type="Animation" id="Animation_fncu2"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:knockback_mult")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [1]
+}
+
+[sub_resource type="Animation" id="Animation_fa7bs"]
+resource_name = "kbmult"
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:knockback_mult")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 1),
+"transitions": PackedFloat32Array(0.4061263, 1),
+"update": 0,
+"values": [1, 0.0]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_fncu2"]
+_data = {
+&"RESET": SubResource("Animation_fncu2"),
+&"kbmult": SubResource("Animation_fa7bs")
+}
+
+[node name="CharacterBody2D" type="CharacterBody2D" unique_id=290435939 groups=["burger"]]
+collision_layer = 4102
+collision_mask = 2
+script = ExtResource("1_vdo56")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=765820294]
+position = Vector2(3, 15)
+scale = Vector2(1.5, 1.5)
+shape = SubResource("CircleShape2D_04oio")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1477988312]
+z_index = 1
+position = Vector2(4, 61)
+texture = ExtResource("2_gy7s7")
+offset = Vector2(-2.667, -60)
+hframes = 5
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=1312286874]
+libraries/ = SubResource("AnimationLibrary_fa7bs")
+autoplay = &"new_animation"
+
+[node name="Shadow" type="Sprite2D" parent="." unique_id=1507248588]
+position = Vector2(1, 27)
+scale = Vector2(1, 0.5)
+texture = SubResource("GradientTexture2D_gy7s7")
+
+[node name="AnimationPlayer3" type="AnimationPlayer" parent="." unique_id=1900510692]
+libraries/ = SubResource("AnimationLibrary_fncu2")
+speed_scale = 1.15

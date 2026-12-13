@@ -10,7 +10,7 @@ func _ready() -> void:
 	$"../RichTextLabel3".text = ""
 	var thing = 15
 	while thing > 0:
-		$"../RichTextLabel3".text += "dunno yet - this game ost" + "     "
+		$"../RichTextLabel3".text += "Unworthy King - Unworthy King OST" + "     "
 		thing -= 1
 
 

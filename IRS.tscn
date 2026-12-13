@@ -7,13 +7,25 @@
 [ext_resource type="Texture2D" uid="uid://kcv14h3ujlrm" path="res://deadguy.png" id="5_vlhw0"]
 [ext_resource type="Script" uid="uid://bpdq0g34illoy" path="res://marker_2d_2.gd" id="5_vnp4u"]
 [ext_resource type="Texture2D" uid="uid://dtsng2a0irkcw" path="res://playergun.png" id="6_vnp4u"]
+[ext_resource type="Texture2D" uid="uid://cktr7gu42cwaa" path="res://drumstick4.png" id="7_obo0i"]
+[ext_resource type="Texture2D" uid="uid://c3l6o68xmsx8o" path="res://drumstick1.png" id="8_xu1gm"]
+[ext_resource type="Texture2D" uid="uid://cjt3ieldlvfjl" path="res://drumstick3.png" id="9_mrj44"]
+[ext_resource type="Texture2D" uid="uid://c2sx56h53spwd" path="res://drumstick2.png" id="10_c2yyr"]
+[ext_resource type="Texture2D" uid="uid://drbni0v8g3tvc" path="res://wone2.png" id="11_gs728"]
+[ext_resource type="Texture2D" uid="uid://bsdvs6ahteqb4" path="res://wone1.png" id="12_4tql2"]
+[ext_resource type="AudioStream" uid="uid://bq0tdlptym8lt" path="res://drink.mp3" id="12_dmhux"]
+[ext_resource type="FontFile" uid="uid://boradci55pijf" path="res://Unnamed.fnt" id="13_nf1tc"]
+[ext_resource type="AudioStream" uid="uid://c3cef6vly8abb" path="res://eat.mp3" id="13_s7lhl"]
+[ext_resource type="AudioStream" uid="uid://cy2tb77qms7qg" path="res://die.mp3" id="14_6srgr"]
+[ext_resource type="AudioStream" uid="uid://cugdxldqh1cuu" path="res://hurt.mp3" id="15_2dpgy"]
+[ext_resource type="AudioStream" uid="uid://b1s1o64urhdai" path="res://shoot.mp3" id="16_s7lhl"]
 
-[sub_resource type="Gradient" id="Gradient_prwsp"]
+[sub_resource type="Gradient" id="Gradient_obo0i"]
 interpolation_mode = 1
 colors = PackedColorArray(0, 0, 0, 0.23921569, 0, 0, 0, 0)
 
 [sub_resource type="GradientTexture2D" id="GradientTexture2D_62y41"]
-gradient = SubResource("Gradient_prwsp")
+gradient = SubResource("Gradient_obo0i")
 fill = 1
 fill_from = Vector2(0.50869566, 0.50652176)
 fill_to = Vector2(0.8565217, 0.23260869)
@@ -27,7 +39,7 @@ shader_parameter/flash_value = 0.0
 [sub_resource type="CapsuleShape2D" id="CapsuleShape2D_62y41"]
 height = 48.0
 
-[sub_resource type="Animation" id="Animation_nfvhy"]
+[sub_resource type="Animation" id="Animation_1jxqw"]
 length = 0.001
 tracks/0/type = "value"
 tracks/0/imported = false
@@ -142,7 +154,7 @@ tracks/0/keys = {
 "values": [1.0, 0.0]
 }
 
-[sub_resource type="Animation" id="Animation_domqy"]
+[sub_resource type="Animation" id="Animation_dw050"]
 resource_name = "idle"
 length = 10.0
 tracks/0/type = "value"
@@ -233,7 +245,47 @@ tracks/0/keys = {
 "values": [1.0, 0.0]
 }
 
-[sub_resource type="Animation" id="Animation_3ph5a"]
+[sub_resource type="Animation" id="Animation_vnp4u"]
+resource_name = "spawn"
+length = 0.9
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Marker2D/Guy:scale")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.6666666, 0.7, 0.9),
+"transitions": PackedFloat32Array(1, 1000000, 0.43527532, 1),
+"update": 0,
+"values": [Vector2(1, 1), Vector2(1, 1), Vector2(2, 0.5), Vector2(1, 1)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Marker2D/Guy:position")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.7),
+"transitions": PackedFloat32Array(1.5157164, 1),
+"update": 0,
+"values": [Vector2(0, -2000), Vector2(0, 0)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("Shadow:scale")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0, 0.7),
+"transitions": PackedFloat32Array(4.9245768, 1),
+"update": 0,
+"values": [Vector2(0, 0), Vector2(0.5, 0.5)]
+}
+
+[sub_resource type="Animation" id="Animation_b26j0"]
 resource_name = "walk"
 length = 0.8
 loop_mode = 1
@@ -300,11 +352,12 @@ tracks/4/keys = {
 
 [sub_resource type="AnimationLibrary" id="AnimationLibrary_gqkur"]
 _data = {
-&"RESET": SubResource("Animation_nfvhy"),
+&"RESET": SubResource("Animation_1jxqw"),
 &"hurt": SubResource("Animation_lldsj"),
-&"idle": SubResource("Animation_domqy"),
+&"idle": SubResource("Animation_dw050"),
 &"kbmult": SubResource("Animation_alf57"),
-&"walk": SubResource("Animation_3ph5a")
+&"spawn": SubResource("Animation_vnp4u"),
+&"walk": SubResource("Animation_b26j0")
 }
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_prwsp"]
@@ -313,10 +366,35 @@ size = Vector2(39, 75)
 [sub_resource type="CircleShape2D" id="CircleShape2D_alf57"]
 radius = 307.27512
 
+[sub_resource type="AudioStreamRandomizer" id="AudioStreamRandomizer_gs728"]
+random_pitch = 1.122462
+streams_count = 1
+stream_0/stream = ExtResource("12_dmhux")
+
+[sub_resource type="AudioStreamRandomizer" id="AudioStreamRandomizer_4tql2"]
+random_pitch = 1.122462
+streams_count = 1
+stream_0/stream = ExtResource("13_s7lhl")
+
+[sub_resource type="AudioStreamRandomizer" id="AudioStreamRandomizer_nf1tc"]
+streams_count = 1
+stream_0/stream = ExtResource("14_6srgr")
+
+[sub_resource type="AudioStreamRandomizer" id="AudioStreamRandomizer_e1tls"]
+random_pitch = 1.122462
+streams_count = 1
+stream_0/stream = ExtResource("15_2dpgy")
+
+[sub_resource type="AudioStreamRandomizer" id="AudioStreamRandomizer_6srgr"]
+random_pitch = 1.122462
+streams_count = 1
+stream_0/stream = ExtResource("16_s7lhl")
+
 [node name="dude" type="CharacterBody2D" unique_id=996497016 groups=["dude"]]
+collision_layer = 5
 collision_mask = 2
 script = ExtResource("1_hr5jg")
-speed = 200
+speed = 25
 namelist = Array[StringName]([&"dave", &"don", &"daniel", &"gary", &"jerry", &"bob", &"tod", &"ted", &"laine", &"lou", &"oscar", &"suzi", &"pete", &"miles", &"charlie", &"birdie", &"mike", &"pat", &"selma", &"homer", &"bart", &"maggie", &"isaac", &"cain", &"judas", &"jesus", &"eve", &"eden", &"the forgotten", &"the lost", &"tainted isaac", &"tainted samson", &"samson", &"dude", &"bro", &"man", &"men", &"kid", &"pal", &"chum", &"friend", &"indigo", &"ellie", &"arlo", &"silas", &"andres", &"uchendu", &"chris", &"kris", &"akil", &"toby", &"john", &"juan", &"jon", &"garfield", &"odie", &"nermal", &"yuno miles", &"adam sandler", &"edmund mcmillen", &"towart", &"sweeny", &"ballsack", &"chaz", &"tom", &"zorahn mamdani", &"bloodshot", &"dismemberment roads", &"platformer but", &"lemonz", &"lemon", &"milele", &"codfish", &"name", &"game", &"jam", &"peppino", &"fart", &"shart", &"gabriel", &"???", &"lazurus", &"markiplier", &"ferb", &"phineas", &"jacob", &"esau", &"dilbert", &"nubert", &"bert", &"gurt", &"hornet", &"kevin macleod", &"albert einstien", &"andrew cunningham", &"darby conley", &"steven pastis", &"zombie", &"lottie", &"barack obama", &"rotund horse", &"vurp", &"sleep", &"robert topala"])
 irs = true
 
@@ -356,13 +434,56 @@ scale = Vector2(1, -1)
 script = ExtResource("5_vnp4u")
 
 [node name="Sprite2D" type="Sprite2D" parent="Marker2D/Guy/RichTextLabel/Marker2D2" unique_id=1774621974]
-position = Vector2(29.167294, 12.219039)
+position = Vector2(45, 0.36642757)
 texture = ExtResource("6_vnp4u")
-offset = Vector2(10.928961, -13.219057)
+offset = Vector2(-13.975576, -1.3664465)
 flip_h = true
 
-[node name="Marker2D" type="Marker2D" parent="Marker2D/Guy/RichTextLabel/Marker2D2/Sprite2D" unique_id=2008072128]
-position = Vector2(53.903748, -1.053977)
+[node name="Hunger" type="TextureProgressBar" parent="Marker2D/Guy" unique_id=1136569824]
+offset_left = 22.0
+offset_top = -73.0
+offset_right = 72.0
+offset_bottom = -23.0
+pivot_offset = Vector2(-22, 67)
+value = 75.0
+fill_mode = 5
+texture_under = ExtResource("7_obo0i")
+texture_progress = ExtResource("8_xu1gm")
+
+[node name="Water" type="TextureProgressBar" parent="Marker2D/Guy" unique_id=1404325838]
+offset_left = 23.0
+offset_top = -43.0
+offset_right = 73.0
+offset_bottom = 7.0
+pivot_offset = Vector2(-23, 38)
+value = 75.0
+fill_mode = 5
+texture_under = ExtResource("9_mrj44")
+texture_progress = ExtResource("10_c2yyr")
+
+[node name="Wine" type="TextureProgressBar" parent="Marker2D/Guy" unique_id=619378645]
+visible = false
+offset_left = 39.0
+offset_top = -39.0
+offset_right = 89.0
+offset_bottom = 11.0
+pivot_offset = Vector2(-40, 11)
+max_value = 120.0
+value = 75.0
+fill_mode = 5
+texture_under = ExtResource("11_gs728")
+texture_progress = ExtResource("12_4tql2")
+
+[node name="RichTextLabel" type="RichTextLabel" parent="Marker2D/Guy/Wine" unique_id=558858252]
+clip_contents = false
+layout_mode = 0
+offset_left = 17.0
+offset_top = -4.0
+offset_right = 57.0
+offset_bottom = 36.0
+scale = Vector2(0.6, 0.6)
+theme_override_fonts/normal_font = ExtResource("13_nf1tc")
+text = "0"
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1830913416]
 position = Vector2(1, -28)
@@ -370,6 +491,7 @@ shape = SubResource("CapsuleShape2D_62y41")
 
 [node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=1524296083]
 libraries/ = SubResource("AnimationLibrary_gqkur")
+autoplay = &"spawn"
 
 [node name="AnimationPlayer2" type="AnimationPlayer" parent="." unique_id=572256785]
 libraries/ = SubResource("AnimationLibrary_gqkur")
@@ -392,6 +514,16 @@ one_shot = true
 [node name="Timer3" type="Timer" parent="." unique_id=1391862636]
 wait_time = 30.0
 autostart = true
+
+[node name="FoodTimer" type="Timer" parent="." unique_id=1181931629]
+wait_time = 300.0
+one_shot = true
+
+[node name="WaterTimer" type="Timer" parent="." unique_id=197310537]
+wait_time = 180.0
+
+[node name="WineTimer" type="Timer" parent="." unique_id=737459276]
+wait_time = 20.0
 
 [node name="Area2D" type="Area2D" parent="." unique_id=1212579301]
 
@@ -418,10 +550,35 @@ position = Vector2(1, -28)
 shape = SubResource("CircleShape2D_alf57")
 
 [node name="IRSShoot" type="Timer" parent="." unique_id=1560723016]
-wait_time = 0.25
 
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=2029144428]
+stream = SubResource("AudioStreamRandomizer_gs728")
+
+[node name="AudioStreamPlayer2" type="AudioStreamPlayer" parent="." unique_id=402449124]
+stream = SubResource("AudioStreamRandomizer_4tql2")
+
+[node name="AudioStreamPlayer3" type="AudioStreamPlayer" parent="." unique_id=299553707]
+stream = SubResource("AudioStreamRandomizer_nf1tc")
+
+[node name="AudioStreamPlayer4" type="AudioStreamPlayer" parent="." unique_id=942710632]
+stream = SubResource("AudioStreamRandomizer_e1tls")
+
+[node name="AudioStreamPlayer5" type="AudioStreamPlayer" parent="." unique_id=1994199317]
+stream = SubResource("AudioStreamRandomizer_6srgr")
+
+[node name="DirChangeCooldown" type="Timer" parent="." unique_id=1154930175]
+wait_time = 0.25
+one_shot = true
+
+[connection signal="animation_finished" from="AnimationPlayer" to="." method="_on_animation_player_animation_finished"]
 [connection signal="timeout" from="Timer2" to="." method="_on_timer_2_timeout"]
 [connection signal="timeout" from="Timer3" to="." method="_on_timer_3_timeout"]
+[connection signal="timeout" from="FoodTimer" to="." method="_on_timer_2_timeout"]
+[connection signal="timeout" from="FoodTimer" to="." method="_on_food_timer_timeout"]
+[connection signal="timeout" from="WaterTimer" to="." method="_on_timer_3_timeout"]
+[connection signal="timeout" from="WaterTimer" to="." method="_on_water_timer_timeout"]
+[connection signal="timeout" from="WineTimer" to="." method="_on_timer_3_timeout"]
+[connection signal="timeout" from="WineTimer" to="." method="_on_wine_timer_timeout"]
 [connection signal="body_entered" from="Area2D" to="." method="_on_area_2d_body_entered"]
 [connection signal="mouse_entered" from="Area2D" to="." method="_on_area_2d_mouse_entered"]
 [connection signal="mouse_exited" from="Area2D" to="." method="_on_area_2d_mouse_exited"]

@@ -1,0 +1,96 @@
+[gd_scene format=3 uid="uid://dhyqo4y1ho2dp"]
+
+[ext_resource type="Texture2D" uid="uid://du0n55tx2djl1" path="res://car2.png" id="1_ofbap"]
+[ext_resource type="Script" uid="uid://cch6t7jo3s6g6" path="res://blood_drive.gd" id="1_rgtmb"]
+[ext_resource type="Texture2D" uid="uid://cg0tcifd7ftkv" path="res://bloobank2.png" id="2_rgtmb"]
+[ext_resource type="Texture2D" uid="uid://d2pro224813r5" path="res://bloobank1.png" id="3_ai625"]
+[ext_resource type="Script" uid="uid://b1x3chj6cki04" path="res://ui_anim.gd" id="4_fmwe8"]
+[ext_resource type="Texture2D" uid="uid://f3e8l4mukekt" path="res://wheel.png" id="5_5btr0"]
+
+[sub_resource type="Animation" id="Animation_rrc5v"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Sprite2D2:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(118, 67)]
+}
+
+[sub_resource type="Animation" id="Animation_woml1"]
+resource_name = "car"
+length = 0.2
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Sprite2D2:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0.002325669, 0.1),
+"transitions": PackedFloat32Array(1e-05, 0.06388266),
+"update": 0,
+"values": [Vector2(118, 67), Vector2(118, 65)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_ip2ya"]
+_data = {
+&"RESET": SubResource("Animation_rrc5v"),
+&"car": SubResource("Animation_woml1")
+}
+
+[node name="Button" type="Button" unique_id=103847414]
+offset_left = -117.0
+offset_top = -68.0
+offset_right = 131.0
+offset_bottom = 66.0
+pivot_offset = Vector2(94, 78)
+flat = true
+script = ExtResource("1_rgtmb")
+
+[node name="Sprite2D2" type="Sprite2D" parent="." unique_id=1893218024]
+position = Vector2(118, 67)
+texture = ExtResource("1_ofbap")
+offset = Vector2(0, 24)
+
+[node name="Sprite2D" type="TextureProgressBar" parent="Sprite2D2" unique_id=15858086]
+z_index = 1
+offset_left = -93.0
+offset_top = -48.807297
+offset_right = 97.0
+offset_bottom = 47.192703
+max_value = 1500.0
+value = 50.0
+fill_mode = 3
+texture_under = ExtResource("2_rgtmb")
+texture_progress = ExtResource("3_ai625")
+
+[node name="Ui_Animation" type="Node" parent="." unique_id=287534623]
+script = ExtResource("4_fmwe8")
+hoverscale = Vector2(2.1, 2.1)
+hoverscalebetter = Vector2(2.3, 2.3)
+rate = 0.1
+transition = 10
+click_transition = 1
+metadata/_custom_type_script = "uid://b1x3chj6cki04"
+
+[node name="Sprite2D3" type="Sprite2D" parent="." unique_id=1839860568]
+z_index = 2
+position = Vector2(-1, 149)
+texture = ExtResource("5_5btr0")
+
+[node name="Sprite2D4" type="Sprite2D" parent="." unique_id=1557063632]
+z_index = 2
+position = Vector2(159, 149)
+texture = ExtResource("5_5btr0")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=439216033]
+libraries/ = SubResource("AnimationLibrary_ip2ya")
+
+[connection signal="pressed" from="." to="." method="_on_pressed"]

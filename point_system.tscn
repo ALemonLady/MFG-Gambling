@@ -1,0 +1,31 @@
+[gd_scene format=3 uid="uid://qkpfyofe0cpd"]
+
+[sub_resource type="GDScript" id="GDScript_7rywa"]
+script/source = "extends Control
+const POINT_STYLE = preload(\"res://point_style.tscn\")
+
+# Called when the node enters the scene tree for the first time.
+func _ready() -> void:
+	Global.connect(\"pointgain\",pointgain)
+
+
+# Called every frame. 'delta' is the elapsed time since the previous frame.
+func _process(delta: float) -> void:
+	if Input.is_action_just_pressed(\"breathe\"):
+		pointgain(-1,\"fuck you\")
+
+func pointgain(gain,reason):
+	var style = POINT_STYLE.instantiate()
+	style.gain = gain * Global.money_mult
+	Global.bucks += gain * Global.money_mult
+	style.string = reason
+	style.set_deferred(\"size\",Vector2(1000,200))
+	style.modulate.a8 = 255
+	add_child(style)
+"
+
+[node name="PointSystem" type="Control" unique_id=631510492]
+layout_mode = 3
+anchors_preset = 0
+mouse_filter = 2
+script = SubResource("GDScript_7rywa")

@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://b67dpflsbgg26"]
+
+[sub_resource type="Gradient" id="Gradient_xcu8f"]
+offsets = PackedFloat32Array(0)
+colors = PackedColorArray(0, 0, 0, 1)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_4utgp"]
+gradient = SubResource("Gradient_xcu8f")
+
+[node name="Node2D" type="CanvasLayer" unique_id=1273693537]
+layer = -1000
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1109129707]
+scale = Vector2(10000, 10000)
+texture = SubResource("GradientTexture2D_4utgp")

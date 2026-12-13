@@ -1,0 +1,71 @@
+[gd_scene format=3 uid="uid://c6k34cbjoflx2"]
+
+[ext_resource type="FontFile" uid="uid://boradci55pijf" path="res://Unnamed.fnt" id="1_uk57o"]
+
+[sub_resource type="GDScript" id="GDScript_5bemu"]
+script/source = "extends RichTextLabel
+var string : String
+var gain : float
+var step
+var position_goal := 0
+var symbol : String
+
+# Called when the node enters the scene tree for the first time.
+func _ready() -> void:
+	Global.connect(\"pointgain\",time_pass)
+
+
+# Called every frame. 'delta' is the elapsed time since the previous frame.
+func _process(delta: float) -> void:
+	if gain >= 0:
+		symbol = \"+\"
+		self_modulate =  Color(\"547e64\")
+	else:
+		symbol = \"-\"
+		self_modulate = Color(\"b33831\")
+	text = symbol + \"$\" + str(abs(gain)) + \" \" + string  
+	if modulate.a8 <= 0:
+		queue_free()
+
+func _on_timer_timeout() -> void:
+	modulate.a8 -= 17/10
+func time_pass(gain,reason):
+	position_goal += 25
+	get_tree().create_tween().tween_property(self,\"position\",Vector2(0,position_goal),0.5).set_trans(Tween.TRANS_SPRING)
+	modulate.a8 -= 17
+"
+
+[node name="PointStyle" type="RichTextLabel" unique_id=1526422183]
+clip_contents = false
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+theme_override_constants/outline_size = 10
+theme_override_fonts/normal_font = ExtResource("1_uk57o")
+theme_override_font_sizes/bold_font_size = 32
+theme_override_font_sizes/bold_italics_font_size = 20
+theme_override_font_sizes/mono_font_size = 30
+bbcode_enabled = true
+text = "put a frog in your butt"
+script = SubResource("GDScript_5bemu")
+metadata/_edit_use_anchors_ = true
+
+[node name="Timer" type="Timer" parent="." unique_id=2005128428]
+wait_time = 0.06
+autostart = true
+
+[node name="RichTextLabel" type="RichTextLabel" parent="." unique_id=140793794]
+visible = false
+layout_mode = 0
+offset_top = 25.0
+offset_right = 263.0
+offset_bottom = 65.0
+theme_override_fonts/normal_font = ExtResource("1_uk57o")
+bbcode_enabled = true
+text = "[color=ORANGE][shake level=15 rate=50
+][+50] Armored Kill"
+
+[connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]

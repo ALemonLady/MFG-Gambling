@@ -7,6 +7,9 @@
 [ext_resource type="Texture2D" uid="uid://culja1iu61git" path="res://45degsquare.png" id="4_diibn"]
 [ext_resource type="Texture2D" uid="uid://c3on276jqmmqf" path="res://upgrade box.png" id="4_klxme"]
 [ext_resource type="FontFile" uid="uid://jpne3b66jy5m" path="res://Obelisk-Demo.ttf" id="5_moly5"]
+[ext_resource type="AudioStream" uid="uid://bb6whn0kl8g8s" path="res://open.mp3" id="6_4t3gl"]
+[ext_resource type="AudioStream" uid="uid://dhxglkydtn3ak" path="res://close.mp3" id="7_w7dk1"]
+[ext_resource type="AudioStream" uid="uid://cgegqovabbljr" path="res://buy.mp3" id="8_3q6xw"]
 
 [sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_hj5gr"]
 
@@ -17,6 +20,11 @@
 [sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_moly5"]
 
 [sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_diibn"]
+
+[sub_resource type="AudioStreamRandomizer" id="AudioStreamRandomizer_g7gma"]
+random_pitch = 1.0594631
+streams_count = 1
+stream_0/stream = ExtResource("6_4t3gl")
 
 [sub_resource type="Animation" id="Animation_50jy6"]
 length = 0.001
@@ -161,6 +169,11 @@ _data = {
 
 [sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_3q6xw"]
 
+[sub_resource type="AudioStreamRandomizer" id="AudioStreamRandomizer_4t3gl"]
+random_pitch = 1.0594631
+streams_count = 1
+stream_0/stream = ExtResource("8_3q6xw")
+
 [node name="Upgrade" type="Node2D" unique_id=172441347]
 script = ExtResource("1_moly5")
 
@@ -200,7 +213,16 @@ hoverscale = Vector2(1.25, 1.25)
 hoverscalebetter = Vector2(1.5, 1.5)
 rate = 0.25
 transition = 10
+sounds = true
 metadata/_custom_type_script = "uid://b1x3chj6cki04"
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="Button/Ui_Animation" unique_id=1334492396]
+stream = SubResource("AudioStreamRandomizer_g7gma")
+volume_db = -10.0
+
+[node name="AudioStreamPlayer2" type="AudioStreamPlayer" parent="Button/Ui_Animation" unique_id=444904582]
+stream = ExtResource("7_w7dk1")
+volume_db = -10.0
 
 [node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=361801679]
 libraries/ = SubResource("AnimationLibrary_moly5")
@@ -212,15 +234,16 @@ texture = ExtResource("4_klxme")
 
 [node name="RichTextLabel" type="RichTextLabel" parent="Sprite2D" unique_id=551490234]
 offset_left = -88.0
-offset_top = -36.999996
-offset_right = 201.99997
-offset_bottom = -3.6666832
-scale = Vector2(0.4, 0.4)
+offset_top = -39.99999
+offset_right = 243.42856
+offset_bottom = 22.857128
+scale = Vector2(0.35, 0.35)
 mouse_filter = 2
 theme_override_fonts/normal_font = ExtResource("5_moly5")
 text = "civillian"
 scroll_active = false
 horizontal_alignment = 1
+vertical_alignment = 1
 
 [node name="RichTextLabel2" type="RichTextLabel" parent="Sprite2D" unique_id=1115252125]
 offset_left = 38.999985
@@ -273,6 +296,14 @@ theme_override_styles/focus = SubResource("StyleBoxEmpty_3q6xw")
 flat = true
 
 [node name="Node" type="Node" parent="." unique_id=432237420]
+
+[node name="AudioStreamPlayer3" type="AudioStreamPlayer" parent="." unique_id=1766329241]
+stream = SubResource("AudioStreamRandomizer_4t3gl")
+volume_db = -10.0
+
+[node name="Line2D" type="Line2D" parent="." unique_id=2117743265]
+z_index = -4000
+points = PackedVector2Array(0, 0)
 
 [connection signal="mouse_entered" from="Button" to="." method="_on_button_mouse_entered"]
 [connection signal="mouse_exited" from="Button" to="." method="_on_button_mouse_exited"]

@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://bwpgu8gb34uy6"
+path="res://.godot/imported/hack thoop.mp3-d97a675cc40e4a77e81f6b6523177847.mp3str"
+
+[deps]
+
+source_file="res://hack thoop.mp3"
+dest_files=["res://.godot/imported/hack thoop.mp3-d97a675cc40e4a77e81f6b6523177847.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

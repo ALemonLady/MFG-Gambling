@@ -7,6 +7,7 @@ class_name Ui_Animation extends Node
 @export var transition: Tween.TransitionType
 @export var click_transition: Tween.TransitionType
 var target
+@export var sounds = false
 var clicked = false
 var target_scale:Vector2
 var stophover:bool=false
@@ -24,6 +25,8 @@ func connection():
 	get_parent().mouse_exited.connect(off_hover)
 	get_parent().pressed.connect(click)
 func on_hover():
+	if sounds:
+		$AudioStreamPlayer2.play()
 	tween("scale",hoverscale,rate)
 
 func off_hover():
@@ -31,6 +34,8 @@ func off_hover():
 		tween("scale",target_scale,rate)
 func click():
 	if clicked == false:
+		if sounds:
+			$AudioStreamPlayer.play()
 		clicked = true
 		tween("scale",hoverscalebetter,0.1)
 		if get_tree() != null:
